@@ -9,6 +9,6 @@ A list of missing features are:</p>
 </ul>
 
 <h2>Integration Helper</h2>
-<p>Integration Helper have to support payment solutions that dont support direct requests. It aims to build an html form with all needed parameters and post it to payment provider.</p>
+<p>Integration Helper have to support payment solutions that dont support direct requests. It aims to build an html form with all needed parameters and post it to a payment provider.</p>
 
 <p>For more information about intergation helper see <a href="http://wiki.github.com/Shopify/active_merchant/gatewaysvsintegrations">here</a></p>
