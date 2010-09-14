@@ -1,6 +1,6 @@
 <h2>Gateways</h2>
 
-<p>Most gateways are ready for integration to your php application.
+<p>Most gateways are ready for integration on your php application.
 A list of missing features are:</p>
 <ul>
 <li>AuthorizeNet supports only Advanced Integration Method (AIM). Pending ARB and CIM integrations</li>
