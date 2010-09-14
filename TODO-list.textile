@@ -1,0 +1,14 @@
+<h2>Gateways</h2>
+
+<p>Most gateways are ready for integration to your php application.
+A list of missing features are:</p>
+<ul>
+<li>AuthorizeNet supports only Advanced Integration Method (AIM). Pending ARB and CIM integrations</li>
+<li>Centinel 3D secure gateway needs some test cases to be done. See <a href="https://www.x.com/servlet/JiveServlet/download/172366-7474/Centinel.IntegrationGuide.PayerAuthentication.pdf">pdf </a>. It would be good idea to make these test case using PHPUnit.</li>
+<li>From Paypal only PaypalExpressCheckout is supported. Need to integrate more Paypal solutions. </li>
+</ul>
+
+<h2>Integration Helper</h2>
+<p>Integration Helper have to support payment solutions that dont support direct requests. It aims to build an html form with all needed parameters and post it to payment provider.</p>
+
+<p>For more information about intergation helper see <a href="http://wiki.github.com/Shopify/active_merchant/gatewaysvsintegrations">here</a></p>
