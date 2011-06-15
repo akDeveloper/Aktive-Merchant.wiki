@@ -6,7 +6,7 @@ A list of missing features are:</p>
 <li>AuthorizeNet supports Advanced Integration Method (AIM) and Automated Recurring Billing&trade; (ARB). Pending <del>ARB and</del> CIM integrations</li>
 <li>Centinel 3D secure gateway needs some test cases to be done. See <a href="https://www.x.com/servlet/JiveServlet/download/172366-7474/Centinel.IntegrationGuide.PayerAuthentication.pdf">pdf </a>. It would be good idea to make these test case using PHPUnit.</li>
 <li><del>From Paypal only PaypalExpressCheckout is supported. Need to integrate more Paypal solutions.</del></li>
-<li>Paypal Pro and Paypal Express are supported. <del>Need to integrate Payflow</del>.</li>
+<li>Paypal Pro, Paypal Express and Payflow are supported. <del>Need to integrate Payflow</del>.</li>
 <li>Add rest of the gateways which Active Merchant has.</li>
 </ul>
 
