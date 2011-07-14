@@ -2,5 +2,6 @@
 <p>The aim is to provide a common interface for integrating payment solutions on php application.</p>
 
 <ul>
+<li><a href="https://github.com/akDeveloper/Aktive-Merchant/wiki/Usage">Usage</a></li>
 <li><a href="https://github.com/akDeveloper/Aktive-Merchant/wiki/TODO-list">Todo List</a></li>
 </ul>
