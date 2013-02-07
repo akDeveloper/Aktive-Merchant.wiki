@@ -1,5 +1,5 @@
-<p>Aktive Merchant is a PHP project based on Ruby's <a href="http://wiki.github.com/Shopify/active_merchant/">Active Merchant</a> library.</p>
-<p>The aim is to provide a common interface for integrating payment solutions on php application.</p>
+<p>Aktive Merchant is a PHP project based on <a href="http://wiki.github.com/Shopify/active_merchant/">Active Merchant</a> library from Ruby.</p>
+<p>The aim is to provide common interfaces for integrating payment solutions on php applications.</p>
 
 <ul>
 <li><a href="https://github.com/akDeveloper/Aktive-Merchant/wiki/Usage">Usage</a></li>
