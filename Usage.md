@@ -44,9 +44,10 @@ $credit_card->isValid(); // Returns true or false
 ```
 ## Sending a transaction
 ```
+<?php
 # Extra options for transaction
 $options = array(
-    'order_id' => 'REF' . $gateway->generate_unique_id(),
+    'order_id' => 'REF' . $gateway->generateUniqueId(),
     'description' => 'Test Transaction',
     'address' => array(
         'address1' => '1234 Street',
