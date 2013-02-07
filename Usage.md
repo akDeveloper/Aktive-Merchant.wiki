@@ -75,4 +75,4 @@ Each transaction returns an `AktiveMerchant\Billing\Response` object. From this 
 * `AktiveMerchant\Billing\Response::message()` Human-readable message provided with the response.
 * `AktiveMerchant\Billing\Response::avs_result()` Address verification result.
 * `AktiveMerchant\Billing\Response::cvv_result()` Card verification value result.
-* `AktiveMerchant\Billing\Response::params()` * `AktiveMerchant\Billing\Response::cvv_result()` Card verification value result..
+* `AktiveMerchant\Billing\Response::params()` All additional parameters available for this response
