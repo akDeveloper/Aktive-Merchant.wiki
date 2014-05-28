@@ -64,7 +64,7 @@ if ( $response->success() ) {
     echo $response->message();
 }
 ```
-`$options` array contains some information that needed from transaction. Options are not common foreach gateway, althought there are some common keys like `address` or `billing_address`, `order_id` etc.
+`$options` array contains some information that needed from transaction. Options are not common for all gateways, although there are some common keys like `address` or `billing_address`, `order_id` etc.
 
 ## Analyzing Response
 Each transaction returns an `AktiveMerchant\Billing\Response` object. From this object you can get information about transaction status and details.
