@@ -1,11 +1,11 @@
 ## Including the library
-```
+```php
 <?php
 
 require_once('path/to/autoload.php');
 ```
 or if you are using composer
-```
+```php
 <?php
 
 require 'vendor/autoload.php';
@@ -13,7 +13,7 @@ require 'vendor/autoload.php';
 
 ## Setting up the gateway
 
-```
+```php
 <?php
 use AktiveMerchant\Billing\Base; //Use Base class
 use AktiveMerchant\Billing\MyGateway; //Use a gateway
@@ -25,7 +25,7 @@ $gateway = new MyGateway(array('login'=>'<password>', 'password'=>'<password>'))
 Create a new instance of a gateway and add an array with credential options. According to gateway, credential options may vary. In this case `MyGateway` needs only login and password.
 
 ## Setting up the CreditCard object
-```
+```php
 <?php
 use AktiveMerchant\Billing\CreditCard;
 
@@ -43,7 +43,7 @@ $credit_card = new CreditCard(
 $credit_card->isValid(); // Returns true or false
 ```
 ## Sending a transaction
-```
+```php
 <?php
 # Extra options for transaction
 $options = array(
@@ -56,8 +56,10 @@ $options = array(
     )
 );
 
+$amount = 100; #100 cents 1.00 dollars
+
 # Authorize transaction
-$response = $gateway->authorize('100', $credit_card, $options);
+$response = $gateway->authorize($amount, $credit_card, $options);
 if ( $response->success() ) {
     echo 'Success Authorize';
 } else {
