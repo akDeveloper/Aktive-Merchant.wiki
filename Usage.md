@@ -56,7 +56,7 @@ $options = array(
     )
 );
 
-$amount = 100; #100 cents 1.00 dollars
+$amount = 100; #100 in base currency unit
 
 # Authorize transaction
 $response = $gateway->authorize($amount, $credit_card, $options);
